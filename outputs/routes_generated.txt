@@ -1,0 +1,8 @@
+--- Base Graph: Centro -> Bairro C ---
+Path: ['Centro', 'Bairro B', 'Bairro C']
+Cost (minutes): 13.0
+
+--- Extended Graph: Centro -> Bairro D ---
+Path: ['Centro', 'Bairro F', 'Bairro D']
+Cost (minutes): 16.0
+

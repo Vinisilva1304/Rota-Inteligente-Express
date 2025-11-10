@@ -1,0 +1,5 @@
+origin,destination,time_min
+Centro,Bairro A,10
+Centro,Bairro B,8
+Bairro A,Bairro C,6
+Bairro B,Bairro C,5
